@@ -17,3 +17,7 @@ Area 6: Unfinished Office With No Roof -- This area would be used to put Scrags 
 Area 7: Open Backyard -- This is similar to the courtyard area but with more cover so that the player uses against the Shambler that will spawn in the center and must be killed to access the goal.
 
 # Bubble Diagram
+
+This will be the planned layout of how the areas would be connected to each other.
+
+![](https://i.imgur.com/NSzX41N.png)
