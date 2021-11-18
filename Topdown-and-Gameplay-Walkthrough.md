@@ -1,6 +1,6 @@
 ## Area 2 (Courtyard)
 
-![](https://i.imgur.com/R9xET8x.png)
+![](https://i.imgur.com/v0bLXL6.png)
 
 In this top down map of area 2, the courtyard, players will have to navigate the open field while encountering zombies all around the area.
 
@@ -20,7 +20,7 @@ In this top down map of area 2, the courtyard, players will have to navigate the
 
 ## Area 3 (Corridor to the Interior)
 
-![](https://i.imgur.com/jGAMlHH.png)
+![](https://i.imgur.com/lKkoDNL.png)
 
 In this area, players will go into a linear corridor into the interior of the level but they will faced with an Ogre that will be posted above them as the go through, so players will have to wary of their movements when passing or waste a good amount of ammo to take it down.
 
