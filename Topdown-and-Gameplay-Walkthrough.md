@@ -17,3 +17,15 @@ In this top down map of area 2, the courtyard, players will have to navigate the
 3b. The player may go left, up, or right if they went to the middle on the upper part of the map.
 
 3c. The player may go to the left or to the corner to get the resources if the went to the upper right.
+
+## Area 3 (Corridor to the Interior)
+
+![](https://i.imgur.com/jGAMlHH.png)
+
+In this area, players will go into a linear corridor into the interior of the level but they will faced with an Ogre that will be posted above them as the go through, so players will have to wary of their movements when passing or waste a good amount of ammo to take it down.
+
+1. The player will proceed forward into the more open area.
+
+1. The player will have to dodge the Ogre's grenades or try to kill the Ogre at a far distance.
+
+1. The player will get through and proceed into the interior of the level.
