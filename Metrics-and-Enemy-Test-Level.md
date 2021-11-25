@@ -1,5 +1,7 @@
 To make sure I test my ideas, I created a level where it tests how some stuff may work such as enemy behavior and scale of the actual level. I put in demo-like features of enemies and areas that the finished product will most likely contain.
 
+## Portions/Demos
+
 ![](https://i.imgur.com/CQ4mf28.png)
 
 This image represents what the player would first see when starting the level and going through the main entrance and become prepared for the enemies that may lurk around. At first, the player is thrown against 2 melee enemies and faced backwards to introduce those enemies to the player and get relatively close without getting punished.
