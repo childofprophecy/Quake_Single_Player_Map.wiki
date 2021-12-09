@@ -5,3 +5,5 @@ Gameplay changes were made during the later half of the level since it was mostl
 This image shows that the button on the left opens the green door that is behind the 2 enemies in front of the door.
 
 # Walkthrough
+
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=FjdpgOuc2oU)](https://youtu.be/FjdpgOuc2oU)
